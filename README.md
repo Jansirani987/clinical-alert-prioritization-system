@@ -75,6 +75,6 @@ The prototype is not intended for real-world diagnosis, treatment, or clinical d
 
 ## Author
 
-**Reena Kanagaraj**
+**Jansi rani A A**
 
 Computer Science and Engineering Student
